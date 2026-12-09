@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64">
 <rect x="1" y="1" width="1198" height="62" rx="12" fill="#F6F8FA" stroke="#D1D9E0" stroke-width="1.5"/>
 <text x="28" y="37.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8C959F">07</text>
-<text x="84" y="40.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2328">Allthree</text>
-<text x="330" y="39.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#59636E">агентство и agent-ops для работы с Claude Code</text>
+<text x="84" y="40.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#1F2328">Cert Practice</text>
+<text x="330" y="39.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#59636E">подготовка к IT-сертификатам с ИИ-репетитором</text>
 <circle cx="1081" cy="32.0" r="4.5" fill="#8C959F"/>
 <text x="1172" y="37.0" font-family="ui-monospace, 'SF Mono', SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#8C959F" text-anchor="end">в работе</text>
 </svg>

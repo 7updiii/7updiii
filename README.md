@@ -62,7 +62,7 @@
 <img src="assets/shots/edu-1.jpg" alt="Quanta Edu — скриншот" width="49%">
 <img src="assets/shots/edu-2.jpg" alt="Quanta Edu — скриншот" width="49%">
 </p>
-<p><sub>демо — <a href="https://quantaapp.kz/demo/schools.html">портал сайтов школ</a></sub></p>
+<p><sub>управление сайтами района и кабинет школы с ИИ-правками на двух языках · локальная сборка, данные вымышленные · <a href="https://quantaapp.kz/demo/schools.html">как это работает</a></sub></p>
 </details>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-7-dark.svg"><img src="assets/project-7-light.svg" alt="Cert Practice" width="100%"></picture>
 <details>

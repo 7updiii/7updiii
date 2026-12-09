@@ -15,7 +15,15 @@
 <p><sub><a href="https://quantaapp.kz">quantaapp.kz</a> · демо-кабинет без регистрации — <a href="https://quantaapp.kz/demo">quantaapp.kz/demo</a></sub></p>
 </details>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg"><img src="assets/project-2-light.svg" alt="Quanta ИИ-команда" width="100%"></picture>
-<br/><br/>
+<details>
+<summary><sub>&nbsp;скриншоты · 2</sub></summary>
+<br/>
+<p>
+<img src="assets/shots/aiteam-1.jpg" alt="Quanta ИИ-команда — скриншот" width="49%">
+<img src="assets/shots/aiteam-2.jpg" alt="Quanta ИИ-команда — скриншот" width="49%">
+</p>
+<p><sub>группа сотрудников и доска с графиками · локальная сборка, данные вымышленные</sub></p>
+</details>
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg"><img src="assets/project-3-light.svg" alt="Aura" width="100%"></picture>
 <details>
 <summary><sub>&nbsp;скриншоты · 2</sub></summary>

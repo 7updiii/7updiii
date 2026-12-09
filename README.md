@@ -2,7 +2,42 @@
 
 <br/>
 
-<a href="https://quantaapp.kz"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" alt="Проекты: Quanta, Aura, Eezy Marketing, Media Studio, Quanta Edu, Cert Practice, Allthree" width="100%"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-1-dark.svg"><img src="assets/project-1-light.svg" alt="Quanta" width="100%"></picture>
+<details>
+<summary><sub>&nbsp;скриншоты · 4</sub></summary>
+<br/>
+<p>
+<img src="assets/shots/quanta-1.jpg" alt="Quanta — скриншот" width="49%">
+<img src="assets/shots/quanta-2.jpg" alt="Quanta — скриншот" width="49%">
+<img src="assets/shots/quanta-3.jpg" alt="Quanta — скриншот" width="49%">
+<img src="assets/shots/quanta-4.jpg" alt="Quanta — скриншот" width="49%">
+</p>
+<p><sub><a href="https://quantaapp.kz">quantaapp.kz</a> · демо-кабинет без регистрации — <a href="https://quantaapp.kz/demo">quantaapp.kz/demo</a></sub></p>
+</details>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-2-dark.svg"><img src="assets/project-2-light.svg" alt="Aura" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-3-dark.svg"><img src="assets/project-3-light.svg" alt="Eezy Marketing" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-4-dark.svg"><img src="assets/project-4-light.svg" alt="Media Studio" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-5-dark.svg"><img src="assets/project-5-light.svg" alt="Quanta Edu" width="100%"></picture>
+<details>
+<summary><sub>&nbsp;скриншоты · 2</sub></summary>
+<br/>
+<p>
+<img src="assets/shots/edu-1.jpg" alt="Quanta Edu — скриншот" width="49%">
+<img src="assets/shots/edu-2.jpg" alt="Quanta Edu — скриншот" width="49%">
+</p>
+<p><sub>демо — <a href="https://quantaapp.kz/demo/schools.html">портал сайтов школ</a></sub></p>
+</details>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-6-dark.svg"><img src="assets/project-6-light.svg" alt="Cert Practice" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-7-dark.svg"><img src="assets/project-7-light.svg" alt="Allthree" width="100%"></picture>
+<details>
+<summary><sub>&nbsp;скриншоты · 2</sub></summary>
+<br/>
+<p>
+<img src="assets/shots/allthree-1.jpg" alt="Allthree — скриншот" width="49%">
+<img src="assets/shots/allthree-2.jpg" alt="Allthree — скриншот" width="49%">
+</p>
+<p><sub><a href="https://allthree.dev">allthree.dev</a></sub></p>
+</details>
 
 <br/>
 
